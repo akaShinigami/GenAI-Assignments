@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The overhead associated with using MemGuard as a memory bandwidth regulation mechanism.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A suggests that traditional regulation schemes, like the canonical MemGuard, suffer from significant overheads that limit them to millisecond-scale granularity. Paper B argues that these reported overheads were the result of suboptimal configuration and an outdated implementation of MemGuard. When configured correctly, Paper B demonstrates that MemGuard's actual overhead is significantly lower and comparable to newer approaches like MemPol."
+}

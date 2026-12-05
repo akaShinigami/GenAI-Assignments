@@ -1,0 +1,21 @@
+{
+  "pair_id": "nigam-pair3",
+  "domain": "timing analysis of commercial multicore processors",
+  "paper_a": {
+    "title": "On the Evaluation of the Impact of Shared Resources in Multithreaded COTS Processors in Time-Critical Environments",
+    "authors": "Petar Radojković, Sylvain Girbal, Arnaud Grasset, Eduardo Quiñones, Sami Yehia, Francisco J. Cazorla",
+    "year": 2012,
+    "doi_or_url": "https://doi.org/10.1145/2086696.2086713"
+  },
+  "paper_b": {
+    "title": "Taking a closer look at memory interference effects in commercial-off-the-shelf multicore SoCs",
+    "authors": "Lorenzo Carletti, Andrea Serafini, Gianluca Brilli, Alessandro Capotondi, Alessandro Biasci, Paolo Valente, Andrea Marongiu",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1016/j.sysarc.2025.103487"
+  },
+  "conflicting_claim": "Slowdown from resource-specific synthetic stress tests is a good proxy for worst-case application slowdown from shared-memory interference.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Printed pp. 34:8–34:10, Fig. 2 and §2.4.1: pointer-chasing loads stress the memory hierarchy, and the ratio of co-running to isolated execution time is proposed as a proxy for real-application worst-case slowdown. Printed pp. 34:14–34:18, §§4.1–4.2 and Tables II(a)/III(a): on Atom, synthetic slowdowns reach 15.3× while the real benchmarks show smaller slowdowns. §4.2 qualifies findings by the workloads and processors tested.",
+  "evidence_b": "Printed pp. 5–6, §§3–3.1 and Fig. 4(a–f): some PolyBench workloads exceed the synthetic tests under READ_MISS co-runners. WRITE_MISS produces the highest observed slowdown on NVIDIA TX2, whereas MEMSET does so on Xilinx ZU9EG. Printed p. 10, §5 directly identifies Radojković et al. [5] when discussing the risk of underestimating slowdown with read-miss traffic alone.",
+  "explanation": "Radojković et al. use resource-specific synthetic stressors to estimate worst-case slowdown on their x86 systems, with measured results qualified by hardware and workload. Carletti et al. vary traffic patterns and use real workloads on two SoCs, showing that a conventional read-miss test can underestimate slowdown and that the strongest stressor depends on the platform. This challenges using a limited stressor set as sufficient evidence for a worst-case estimate on a new platform."
+}

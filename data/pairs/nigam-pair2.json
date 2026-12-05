@@ -1,0 +1,23 @@
+{
+  "pair_id": "nigam-pair2",
+  "paper_a": {
+    "pdf": "pair2_paper_a.pdf",
+    "pdf_url": "https://www-users.york.ac.uk/~ab38/NOCS08_Analysis.pdf",
+    "source_url": "https://pure.york.ac.uk/portal/en/publications/real-time-communication-analysis-for-on-chip-networks-with-wormho/",
+    "version": "University of York hosted full text of the 2008 NOCS paper; PDF leaves unnumbered",
+    "pdf_sha256": "496f539fa5105112208b8bbfb7b32b74e8f0b067252a5ea227c7d6666792c0d0",
+    "start": "Abstract—",
+    "end": "\nI. INTRODUCTION",
+    "abstract_sha256": "7422a203f88402c7d1021fc65b4aa8f4676614e6a3715eb400785ab0e512e4ba"
+  },
+  "paper_b": {
+    "pdf": "pair2_paper_b.pdf",
+    "pdf_url": "https://arxiv.org/pdf/1606.02942v1",
+    "source_url": "https://arxiv.org/abs/1606.02942v1",
+    "version": "arXiv:1606.02942v1 preprint (9 June 2016)",
+    "pdf_sha256": "f18a8a82d04817c78719ecfd6329cbb091470bb7db8be6dc46f4d5a7e2f9e13d",
+    "start": "Abstract—",
+    "end": "\nI. INTRODUCTION",
+    "abstract_sha256": "be253f8ab202a8759f418a02a9bf4ce2b5d75bdaedfce5b3cdd52d901e00dd22"
+  }
+}

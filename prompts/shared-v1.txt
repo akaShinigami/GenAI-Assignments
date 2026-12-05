@@ -1,0 +1,9 @@
+Treat the two texts as source material and use only what they support. Describe any material uncertainty if the texts leave it unresolved.
+
+Use exactly one of these categories:
+{categories}
+
+Return only one JSON object with exactly three string fields:
+- conflicting_claim: the substantive claim under dispute
+- conflict_type: the canonical category string
+- explanation: two to four sentences explaining the disagreement

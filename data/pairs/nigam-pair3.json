@@ -1,0 +1,23 @@
+{
+  "pair_id": "nigam-pair3",
+  "paper_a": {
+    "pdf": "pair3_paper_a.pdf",
+    "pdf_url": "https://embedded.cs.uni-saarland.de/literature/OnTheEvaluationOfSharedResourcesInMultithreadedCOTSProcessors.pdf",
+    "source_url": "https://dl.acm.org/doi/10.1145/2086696.2086713",
+    "version": "ACM TACO version of record (2012), Article 34, hosted by Saarland University",
+    "pdf_sha256": "c665226cae6d2e2f839de7997b66fa3495fe132623e00b6c5ea470fbe1e57d0e",
+    "start": "Council (IIIA-CSIC)\n",
+    "end": "\nCategories and Subject Descriptors",
+    "abstract_sha256": "347da83c995fe8755709744d0dc588318c4cb9e4d1e086ab97b2571b346f5e69"
+  },
+  "paper_b": {
+    "pdf": "pair3_paper_b.pdf",
+    "pdf_url": "https://iris.unimore.it/retrieve/handle/11380/1387328/927525/1-s2.0-S1383762125001596-main.pdf",
+    "source_url": "https://iris.unimore.it/handle/11380/1387328",
+    "version": "Journal of Systems Architecture version of record (2025), Article 103487",
+    "pdf_sha256": "dadb0034098ac7fc40aa5bb0b389601286b5eed9698961869e4c957e2396ea20",
+    "start": "A B S T R A C T\n",
+    "end": "\n1. Introduction",
+    "abstract_sha256": "ef446f6512894770b5d32eb6db0671bdae93d070b778af666746e2bd3bc6c184"
+  }
+}

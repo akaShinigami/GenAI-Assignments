@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The accuracy and completeness of schedulability analysis approaches for priority-preemptive wormhole networks.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A proposes an approach focusing on direct and indirect interference to establish an upper bound for packet latency. Paper B argues that earlier approaches, such as those discussed in Paper A, fail to adequately account for the amplification of indirect interference caused by buffering and backpressure. Consequently, Paper B challenges the tightness of Paper A's bounds by introducing a more comprehensive model that incorporates these previously neglected network effects."
+}

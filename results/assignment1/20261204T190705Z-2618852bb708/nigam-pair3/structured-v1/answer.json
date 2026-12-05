@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The existence and identification of a universal worst-case interference benchmark for multithreaded (MT) processors.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A proposes using resource-stressing synthetic benchmarks to establish the upper limit of slowdown and verify the timing predictability of MT architectures. Conversely, Paper B reports that certain real-life workloads generate worse interference than synthetic benchmarks, arguing that no universal worst-case workload exists. While Paper A relies on the efficacy of synthetic benchmarks for timing analysis, Paper B demonstrates that such benchmarks fail to capture the worst-case scenarios caused by specific cache-thrashing behaviors in real-life applications."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The predictability and validity of synthetic benchmarks for determining worst-case execution interference.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A proposes using resource-stressing synthetic benchmarks to estimate the upper limit of slowdown and determine the suitability of MT processors for real-time systems. In contrast, Paper B argues that such synthetic benchmarks fail to capture the worst-case interference, noting that certain real-life workloads generate worse slowdowns than synthetic ones. Consequently, the two papers disagree on whether a synthetic-based methodology is a reliable approach for establishing timing guarantees."
+}

@@ -1,0 +1,3 @@
+# Both API providers use standard-library HTTPS and require no SDK.
+# Extracts PDFs and generates the report.
+PyMuPDF==1.24.14

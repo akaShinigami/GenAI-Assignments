@@ -1,0 +1,2 @@
+Identify the main scientific disagreement between the two supplied papers.
+Compare their research questions, claims, methods, findings, and conditions. Check whether hardware, workloads, definitions, or analytical assumptions differ when relevant. Identify how Paper B challenges Paper A and whether that challenge holds under comparable conditions.

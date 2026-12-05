@@ -1,0 +1,21 @@
+{
+  "pair_id": "nigam-pair1",
+  "domain": "real-time embedded systems",
+  "paper_a": {
+    "title": "MemPol: polling-based microsecond-scale per-core memory bandwidth regulation",
+    "authors": "Alexander Zuepke, Andrea Bastoni, Weifan Chen, Marco Caccamo, Renato Mancuso",
+    "year": 2024,
+    "doi_or_url": "https://doi.org/10.1007/s11241-024-09422-8"
+  },
+  "paper_b": {
+    "title": "Revisiting MemGuard Overhead: A Reproduction Report",
+    "authors": "Weifan Chen, Heechul Yun, Renato Mancuso",
+    "year": 2026,
+    "doi_or_url": "https://arxiv.org/abs/2609.04547v1"
+  },
+  "conflicting_claim": "The large short-period overhead of MemGuard on the ZCU102 is representative of the baseline against which MemPol's performance should be compared.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Printed p. 373, §2.1.1 and Fig. 1: the IsolBench bandwidth benchmark under MemGuard shows up to 2.4× slowdown at 32 µs with timer and PMU interrupts, alongside a lower timer-only curve. Printed pp. 399–400, §6.5 and Fig. 15: the read-only SD-VBS comparison reports higher overheads for MemGuard at shorter periods.",
+  "evidence_b": "Printed pp. 23:4–23:5, §3 and Fig. 1: with an effectively unlimited bandwidth budget, the 32 µs timer-only slowdown was 1.79× with the old version on the master core, 1.05× with the old version off the master core and 1.09× with decentralized commit 67eb0d8. Printed pp. 23:6–23:7, §4 and Fig. 2: the modern MemGuard baseline is competitive with MemPol in the tested SD-VBS read-regulation comparison.",
+  "explanation": "Zuepke et al. use the interrupt overhead of their MemGuard setup to motivate polling from outside the application cores. Chen et al. recover the high timer-only slowdown on the original configuration and then sharply reduce it by moving the task off the master core or using per-core timers. Their comparison challenges how much of MemPol's measured advantage should be attributed to the regulator design rather than the MemGuard baseline configuration."
+}

@@ -1,0 +1,36 @@
+<p class="course">RPTU</p>
+<h1>Detecting Scientific Conflicts<br>with Prompting</h1>
+<p class="subtitle"><b>Arpit Nigam</b> &nbsp;·&nbsp; Matriculation Number 427216<br>
+Engineering with Generative AI &nbsp;·&nbsp; Winter Semester 2026/27<br>
+Assignment 1 &nbsp;|&nbsp; Abstract-only comparison</p>
+
+<h2>Objective and paper selection</h2>
+<p>I tested whether a language model can identify the disputed scientific claim, classify the conflict, and explain it using abstracts alone. I used ChatGPT to help find candidate pairs in real-time and embedded systems, focusing on reproductions and papers that revisit published analyses or benchmarks. I checked that each pair addressed a shared question and used the full papers to establish the reference answers.</p>
+
+<p><b>Pair 1 · Methodological disagreement.</b> <a href="https://doi.org/10.1007/s11241-024-09422-8">Zuepke et al. (2024)</a> use short-period MemGuard overhead on the ZCU102 to motivate MemPol. <a href="https://arxiv.org/abs/2609.04547v1">Chen et al. (2026, preprint)</a> reproduce the high timer-only slowdown and reduce it by moving the benchmark off the master core or using decentralized MemGuard. The dispute concerns how representative the original baseline is (A Fig. 1, B Fig. 1).</p>
+<p><b>Pair 2 · Contradictory results.</b> <a href="https://doi.org/10.1109/NOCS.2008.4492735">Shi and Burns (2008)</a> claim a safe upper bound for latency in priority-preemptive wormhole networks. <a href="https://arxiv.org/abs/1606.02942v1">Indrusiak et al. (2016, preprint)</a> show that downstream backpressure can make that bound underestimate latency (A Theorem 2, B §VI.B).</p>
+<p><b>Pair 3 · Methodological disagreement.</b> <a href="https://doi.org/10.1145/2086696.2086713">Radojković et al. (2012)</a> use resource-specific synthetic stressors to estimate worst-case slowdown on the tested x86 platforms. <a href="https://doi.org/10.1016/j.sysarc.2025.103487">Carletti et al. (2025)</a> show that the choice of stressor and workload can change the worst observed slowdown on modern SoCs (A §§2.4 and 4.2, B Fig. 4).</p>
+
+<h2>Experiment and prompts</h2>
+<p>Gemini <code>gemini-3.1-flash-lite</code> returned one response per pair and strategy in six independent requests. Both strategies used the same A/B abstracts, one candidate, <code>MINIMAL</code> thinking, a 500-output-token cap, and no tools or retrieval. Gold labels were excluded from the prompts. I judged type and claim correctness against the approved references and scored explanation quality from 1 to 5.</p>
+
+<p class="prompt"><b>Direct.</b> ${direct_prompt}</p>
+<p class="prompt"><b>Structured.</b> ${structured_prompt}</p>
+<p class="prompt"><b>Shared instructions appended to each prompt.</b><br>${shared_prompt}</p>
+<p class="note">The full abstract bodies followed in the same order, in labeled Paper A and Paper B blocks.</p>
+
+<!-- pagebreak -->
+
+<h2 class="first">Results</h2>
+${comparison}
+<p>${overall_results} ${strategy_results} Direct prompting performed better on all three measures in this run. The comparison covers three paper pairs and one response per strategy per pair.</p>
+
+<h2>Scientific failure analysis</h2>
+<p><b>Pair 2, structured.</b> Gemini identified buffering and backpressure but described their consequence as a challenge to the bound's <i>tightness</i> and labeled the conflict methodological. Shi and Burns claim an upper bound in Theorem 2, without explicitly modeling buffer capacity or backpressure. In Indrusiak et al. §VI.B, Table III gives flow &tau;<sub>5</sub> a deadline of 250 time units. Table IV gives the Shi-Burns bound as 250 and a simulated maximum of 264 with 10 flits per virtual channel. The computed bound would accept the flow, yet the simulation exceeds its deadline. A loose bound can remain safe above the true worst case. An underestimated bound cannot certify the deadline. The abstracts omit the counterexample, which may have made this distinction harder to identify.</p>
+<p><b>Pair 3, structured.</b> Gemini framed the papers as contradictory results about a universal worst-case benchmark. Radojković et al. use targeted stressors and qualify their empirical conclusions by workload and processor (§4.2). Carletti et al. vary traffic patterns on two different SoCs and find different strongest stressors in Fig. 4, with <code>WRITE_MISS</code> on NVIDIA TX2 and <code>MEMSET</code> on Xilinx ZU9EG. The evidence supports a disagreement about test design and the limits of transferring a benchmark across platforms. The abstracts' broad wording may have encouraged the universal framing.</p>
+
+<h2>What abstracts leave out</h2>
+<p>Abstracts can flag a likely conflict, but the main claim and category sometimes depend on evidence available only in the full text. Pair 1 needs the MemGuard version, core assignment, replenishment period, and distinction between timer-only and combined timer/PMU overhead. Pair 2 needs the flow parameters, buffer sizes and numerical counterexample. Pair 3 needs the platform-specific measurements and the original paper's workload qualifications. In Assignment 2, retrieval-augmented generation could surface the relevant tables, figures and surrounding assumptions so that the explanation can be checked against the papers.</p>
+
+<h2>AI-use disclosure</h2>
+<p>ChatGPT assisted with literature discovery, paper selection, conflict classification, assignment planning, and scientific evaluation review. Codex assisted with implementation, tests, documentation, experimental execution support, and preparation of this report. Google Gemini was the experimental LLM. I reviewed and approved the final gold labels and all six manual judgments.</p>

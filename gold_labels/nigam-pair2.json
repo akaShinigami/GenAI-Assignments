@@ -1,0 +1,21 @@
+{
+  "pair_id": "nigam-pair2",
+  "domain": "hard real-time networks-on-chip",
+  "paper_a": {
+    "title": "Real-Time Communication Analysis for On-Chip Networks with Wormhole Switching",
+    "authors": "Zheng Shi, Alan Burns",
+    "year": 2008,
+    "doi_or_url": "https://doi.org/10.1109/NOCS.2008.4492735"
+  },
+  "paper_b": {
+    "title": "Analysis of buffering effects on hard real-time priority-preemptive wormhole networks",
+    "authors": "Leandro Soares Indrusiak, Alan Burns, Borislav Nikolić",
+    "year": 2016,
+    "doi_or_url": "https://arxiv.org/abs/1606.02942v1"
+  },
+  "conflicting_claim": "Shi and Burns present their computed worst-case packet latency as a safe upper bound for priority-preemptive wormhole networks. Indrusiak et al. show that the bound can be unsafe when finite-buffer backpressure amplifies indirect interference.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Unnumbered PDF pp. 7–8, §IV.B, Eqs. (14)–(15) and §V, Theorem 2: the analysis represents indirect interference through jitter and claims that calculated latency bounds the real worst case when parallel interference exists. PDF pp. 2–4, §§II–III specify flit-level priority preemption, buffered virtual channels and constrained deadlines, without an explicit buffer-capacity/backpressure model.",
+  "evidence_b": "Unnumbered PDF p. 7, §VI.B, Example 2, Fig. 4 and Tables III–IV: on the Xiong et al. flow set, the Shi–Burns bound for τ5 is 250 time units, equal to its deadline. The observed simulation maximum is 264 at 10 flits per virtual channel and 247 at two; the buffer-aware bound is 520 and 262, respectively. §IV, PDF p. 4, explains the repeated blocking induced by downstream backpressure.",
+  "explanation": "Both papers analyze worst-case latency in fixed-priority, flit-preemptive wormhole networks, and Shi and Burns do not explicitly model buffer capacity or backpressure. Indrusiak et al. revisit Xiong et al.'s counterexample and show that downstream backpressure can make a higher-priority packet block a lower-priority flow more than the earlier analysis allows. For τ5, the observed latency of 264 time units with 10-flit buffers exceeds the earlier bound and deadline of 250, showing that the bound can be unsafe under these effects. The two-flit observation stays below the bound in this example."
+}

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+local_sources/
+local_review/
+/AGENTS.md
+/CODEX_MASTER_PROMPT.md
+/Assignment_1_Prompting.pdf
+/pair?_paper_?.pdf
+results/mock/
+results/live/

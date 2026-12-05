@@ -1,0 +1,23 @@
+{
+  "pair_id": "nigam-pair1",
+  "paper_a": {
+    "pdf": "pair1_paper_a.pdf",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11241-024-09422-8.pdf",
+    "source_url": "https://link.springer.com/article/10.1007/s11241-024-09422-8",
+    "version": "Real-Time Systems version of record (2024), pp. 369-412",
+    "pdf_sha256": "6a2b584717154790cb0a023fc9765c97017a099cf7c5d90c130912791ddeafa3",
+    "start": "Abstract\n",
+    "end": "\nKeywords",
+    "abstract_sha256": "1760d33826783e8f829edb5e53a7d8b764ca2f076b51f95acc19175ce9e77895"
+  },
+  "paper_b": {
+    "pdf": "pair1_paper_b.pdf",
+    "pdf_url": "https://arxiv.org/pdf/2609.04547v1",
+    "source_url": "https://arxiv.org/abs/2609.04547v1",
+    "version": "arXiv:2609.04547v1 preprint (3 September 2026)",
+    "pdf_sha256": "368e103ba9780e0076202294f8961dd8ef4792c26b956214f144f6b09e694772",
+    "start": "Abstract\n",
+    "end": "\n2012 ACM Subject Classification",
+    "abstract_sha256": "29ce30a26c4be1395f1985293c04e4c4de9c4c875651efc97abc7e5ad6565527"
+  }
+}

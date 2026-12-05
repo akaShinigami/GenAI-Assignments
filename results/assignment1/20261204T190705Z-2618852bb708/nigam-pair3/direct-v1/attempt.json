@@ -1,0 +1,32 @@
+{
+  "pair_id": "nigam-pair3",
+  "strategy": "direct-v1",
+  "paper_a_sha256": "347da83c995fe8755709744d0dc588318c4cb9e4d1e086ab97b2571b346f5e69",
+  "paper_b_sha256": "ef446f6512894770b5d32eb6db0671bdae93d070b778af666746e2bd3bc6c184",
+  "input_sha256": "04cffd28876a39493f5d25be7177874a915f8c106fe5a49cc051433490c52494",
+  "prompt_sha256": "c47cbc5dae9f86d2078c04d6ac353ab93a7efa1753a7fdc43db72f2ba9210703",
+  "started_at": "2026-12-04T19:07:13.326006+00:00",
+  "response_metadata": {
+    "http_status": 200,
+    "request_id": null,
+    "response_id": "ZA8Ta-jkL4XyvdIPitnO8Qg",
+    "model": "gemini-3.1-flash-lite",
+    "usage": {
+      "promptTokenCount": 802,
+      "candidatesTokenCount": 133,
+      "totalTokenCount": 935,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 802
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "prompt_feedback": null,
+    "model_status": null,
+    "finish_reason": "STOP"
+  },
+  "status": "ok",
+  "finished_at": "2026-12-04T19:07:14.936219+00:00"
+}

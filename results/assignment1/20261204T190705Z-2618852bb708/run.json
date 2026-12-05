@@ -1,0 +1,56 @@
+{
+  "run_id": "20261204T190705Z-2618852bb708",
+  "mode": "live",
+  "started_at": "2026-12-04T19:07:05.178941+00:00",
+  "provider": "google-gemini",
+  "model": "gemini-3.1-flash-lite",
+  "parameters": {
+    "generationConfig": {
+      "candidateCount": 1,
+      "maxOutputTokens": 500,
+      "thinkingConfig": {
+        "thinkingLevel": "MINIMAL",
+        "includeThoughts": false
+      }
+    },
+    "tools": []
+  },
+  "tools": [],
+  "shared_prompt": "shared-v1",
+  "pair_ids": [
+    "nigam-pair1",
+    "nigam-pair2",
+    "nigam-pair3"
+  ],
+  "strategies": [
+    "direct-v1",
+    "structured-v1"
+  ],
+  "preflight": {
+    "model_lookup": {
+      "name": "models/gemini-3.1-flash-lite",
+      "version": "3.1-flash-lite-05-2026",
+      "displayName": "Gemini 3.1 Flash Lite",
+      "description": "Gemini 3.1 Flash Lite",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2,
+      "thinking": true
+    },
+    "free_tier_and_quota": "confirmed by the operator in Google AI Studio"
+  },
+  "finished_at": "2026-12-04T19:07:16.230630+00:00",
+  "failures": 0,
+  "returned_models": [
+    "gemini-3.1-flash-lite"
+  ]
+}
